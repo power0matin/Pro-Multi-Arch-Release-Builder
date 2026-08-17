@@ -1,5 +1,15 @@
 # 🏗️ Pro Multi-Arch Release Builder (Go)
 
+<!-- repo-badges:start -->
+<p align="center">
+  <a href="https://hits.sh/github.com/power0matin/Pro-Multi-Arch-Release-Builder/"><img src="https://hits.sh/github.com/power0matin/Pro-Multi-Arch-Release-Builder.svg?style=flat-square&amp;label=Views&amp;labelColor=18181B&amp;color=0EA5E9&amp;logo=github" alt="Repository Views"/></a>
+  <a href="https://github.com/power0matin/Pro-Multi-Arch-Release-Builder/stargazers"><img src="https://img.shields.io/github/stars/power0matin/Pro-Multi-Arch-Release-Builder?style=flat-square&amp;label=Stars&amp;labelColor=18181B&amp;color=F59E0B&amp;logo=github&amp;logoColor=white" alt="GitHub Stars"/></a>
+  <a href="https://github.com/power0matin/Pro-Multi-Arch-Release-Builder/forks"><img src="https://img.shields.io/github/forks/power0matin/Pro-Multi-Arch-Release-Builder?style=flat-square&amp;label=Forks&amp;labelColor=18181B&amp;color=6366F1&amp;logo=github&amp;logoColor=white" alt="GitHub Forks"/></a>
+  <a href="https://github.com/power0matin/Pro-Multi-Arch-Release-Builder/issues"><img src="https://img.shields.io/github/issues/power0matin/Pro-Multi-Arch-Release-Builder?style=flat-square&amp;label=Issues&amp;labelColor=18181B&amp;color=22C55E&amp;logo=github&amp;logoColor=white" alt="GitHub Issues"/></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/power0matin/Pro-Multi-Arch-Release-Builder?style=flat-square&amp;label=License&amp;labelColor=18181B&amp;color=EF4444&amp;logo=github&amp;logoColor=white" alt="GitHub License"/></a>
+</p>
+<!-- repo-badges:end -->
+
 **Build professional, reproducible, multi-platform releases from a single ZIP.**
 
 <p align="center">
@@ -286,4 +296,3 @@ See [`LICENSE`](./LICENSE) for details.
 * Email: [me@matinshahabadi.ir](mailto:me@matinshahabadi.ir)
 * GitHub: [power0matin](https://github.com/power0matin)
 * LinkedIn: [matin-shahabadi](https://www.linkedin.com/in/matin-shahabadi)
-
