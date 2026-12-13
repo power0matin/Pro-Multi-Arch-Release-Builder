@@ -27,9 +27,11 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y zip
 
       - name: Build
+        env:
+          INPUT_ZIP: ${{ inputs.input_zip || 'input/project.zip' }}
         run: |
           chmod +x build.sh
-          ./build.sh "${{ github.event.inputs.input_zip || 'input/project.zip' }}"
+          ./build.sh "$INPUT_ZIP"
 
       - name: Upload artifacts (always)
         uses: actions/upload-artifact@v4
