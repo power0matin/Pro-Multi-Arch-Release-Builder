@@ -77,6 +77,8 @@ readonly MANIFEST="${PROJECT_DIR}/release.manifest.json"
 : "${LDFLAGS:=-s -w}"
 : "${GOFLAGS:=-buildvcs=false -trimpath}"
 : "${NUM_JOBS:=$(getconf _NPROCESSORS_ONLN 2>/dev/null || echo 4)}"
+[[ "$ARTIFACT_PREFIX" =~ ^[A-Za-z0-9][A-Za-z0-9._-]*$ ]] || die "Unsafe ARTIFACT_PREFIX: ${ARTIFACT_PREFIX}"
+[[ "$OUTPUT_NAME" =~ ^[A-Za-z0-9][A-Za-z0-9._-]*$ ]] || die "Unsafe OUTPUT_NAME: ${OUTPUT_NAME}"
 
 mkdir -p "${SRC_DIR}" "${ASSETS_DIR}"
 cleanup_push "${PROJECT_DIR}.tmp"
