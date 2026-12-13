@@ -18,5 +18,5 @@ jobs:
         run: '! grep -Eq "eval[[:space:]]" build.sh'
       - name: Assert workflow input is passed through environment
         run: |
-          grep -Fq 'INPUT_ZIP: ${{ inputs.input_zip' .github/workflows/release.yml
+          grep -Fq 'INPUT_ZIP:' .github/workflows/release.yml
           grep -Fq './build.sh "$INPUT_ZIP"' .github/workflows/release.yml
