@@ -1,0 +1,22 @@
+name: Build script safety
+
+on:
+  pull_request:
+    paths:
+      - build.sh
+      - .github/workflows/release.yml
+      - .github/workflows/build-safety.yml
+
+jobs:
+  shell:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate Bash syntax
+        run: bash -n build.sh
+      - name: Assert cleanup never evaluates command strings
+        run: '! grep -Eq "eval[[:space:]]" build.sh'
+      - name: Assert workflow input is passed through environment
+        run: |
+          grep -Fq 'INPUT_ZIP: ${{ inputs.input_zip' .github/workflows/release.yml
+          grep -Fq './build.sh "$INPUT_ZIP"' .github/workflows/release.yml
