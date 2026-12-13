@@ -33,11 +33,14 @@ die()   { err "$*"; exit 1; }
 
 need()  { command -v "$1" >/dev/null 2>&1 || die "Missing dependency: $1"; }
 
-_cleanup=()
-cleanup_push() { _cleanup+=("$*"); }
+_cleanup_paths=()
+cleanup_push() { _cleanup_paths+=("$1"); }
 on_exit() {
   local st=$?
-  for cmd in "${_cleanup[@]}"; do eval "$cmd" || true; done
+  local path
+  for path in "${_cleanup_paths[@]}"; do
+    rm -rf -- "$path" || true
+  done
   if (( st != 0 )); then err "Failed (exit=$st)"; fi
 }
 trap on_exit EXIT
@@ -61,6 +64,7 @@ fi
 # -------------------- names & dirs ------------------------
 ZIP_BASENAME="$(basename -- "${INPUT_ZIP}")"
 PROJECT_NAME="${ZIP_BASENAME%.zip}"              # e.g. project.zip -> project
+[[ "$PROJECT_NAME" =~ ^[A-Za-z0-9][A-Za-z0-9._-]*$ ]] || die "Unsafe project name: ${PROJECT_NAME}"
 readonly PROJECT_NAME
 readonly PROJECT_DIR="./${PROJECT_NAME}"
 readonly SRC_DIR="${PROJECT_DIR}/src"
