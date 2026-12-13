@@ -79,7 +79,7 @@ readonly MANIFEST="${PROJECT_DIR}/release.manifest.json"
 : "${NUM_JOBS:=$(getconf _NPROCESSORS_ONLN 2>/dev/null || echo 4)}"
 
 mkdir -p "${SRC_DIR}" "${ASSETS_DIR}"
-cleanup_push "rm -rf \"${PROJECT_DIR}.tmp\""
+cleanup_push "${PROJECT_DIR}.tmp"
 log "Project: ${PROJECT_NAME}"
 log "Extracting -> ${SRC_DIR}"
 unzip -q "${INPUT_ZIP}" -d "${SRC_DIR}"
