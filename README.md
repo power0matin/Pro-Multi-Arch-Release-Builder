@@ -28,6 +28,10 @@
 > 🧰 `release.manifest.json` (machine-readable)
 
  
+<p align="center">
+  <a href="https://matinshahabadi.ir/projects/pro-multi-arch-release-builder/"><img src="https://img.shields.io/badge/Portfolio-View%20project-0EA5E9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="View project on Matin Shahabadi's portfolio"></a>
+</p>
+
 ## 📚 Table of Contents
 
 * [Features](#-features)
